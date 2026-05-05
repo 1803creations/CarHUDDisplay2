@@ -1,0 +1,20 @@
+{
+  "showWhenOnFoot": false,
+  "useMetric": false,
+  "toggleKey": "F9",
+  "drawPanel": true,
+  "panelPosX": 0.90,
+  "panelPosY": 0.40,
+  "panelWidth": 0.23,
+  "panelHeight": 0.25,
+  "panelBackgroundOpacity": 180,
+  "panelBorderOpacity": 220,
+  "panelTextScale": 0.45,
+  "enableFuelSystem": true,
+  "fullTankMiles": 350,
+  "spawnFuelMinPercent": 0.25,
+  "spawnFuelMaxPercent": 0.9,
+  "spawnFullFuel": false,
+  "refuelKey": "R",
+  "refuelControl": "ScriptRB"
+}
